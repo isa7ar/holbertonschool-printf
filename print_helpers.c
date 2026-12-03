@@ -48,6 +48,9 @@ int print_string(const char *str)
  */
 int print_format(char specifier, va_list *args)
 {
+	if (specifier == 'd' || specifier == 'i')
+		return (print_integer(va_arg(*args, int)));
+
 	if (specifier == 'c')
 		return (print_char((char)va_arg(*args, int)));
 

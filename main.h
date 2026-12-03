@@ -10,4 +10,6 @@ int print_char(char c);
 int print_string(const char *str);
 int print_format(char specifier, va_list *args);
 
+int print_integer(int n);
+int print_unsigned(unsigned int n);
 #endif
